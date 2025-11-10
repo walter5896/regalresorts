@@ -1,0 +1,56 @@
+header, nav, main {
+    max-width: 960px;
+    margin: auto;
+}
+
+/* NAVIGATION STUFF GOES HERE  */
+#hamburgerBtn {
+    display: none;
+}
+.moveOver>.content{
+    transform: translateX(0px);
+}
+nav {
+    background-color: transparent;
+    position: static;
+    transform: translateX(0);
+    width: auto;
+ul {
+    display: flex;
+    margin-left: $gutter;
+  
+} //end ul
+ul li a {
+    padding: .6rem 1.5rem;
+    border: none;
+   // border-right: 1px solid rgba(0,0,0,0.25);
+}
+}
+#navWrapper {
+    background-color: #fafaff;
+}
+
+//cards 
+ #cards {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+
+  }
+
+  #cards section {
+    grid-template-columns: 55% 45%;
+    grid-template-areas:
+      "photo name"
+      "photo address"
+      "photo phone";
+      padding: .8rem;
+  }
+a {
+    max-width: 92%;
+}
+h2 {
+    margin: 0 0 0 1rem;
+    font-size: 1.5rem;
+padding-left: 1rem;
+padding-right: 1rem;}
